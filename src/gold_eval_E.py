@@ -94,6 +94,9 @@ def clean_code(x, allowed):
 
 
 def load_human():
+    # The sheet holds review text and is never committed; without it, use the saved tags-only copy.
+    if not (ROOT / "data/processed/label_sheet_200.xlsx").exists():
+        return pd.read_csv(ROOT / "data/labels_human_260.csv")
     sh = pd.read_excel(ROOT / "data/processed/label_sheet_200.xlsx", sheet_name="label",
                        usecols=["n", "stage", "issue", "new_or_existing", "positive"])
     key = pd.read_csv(ROOT / "data/labels_200_key.csv")
