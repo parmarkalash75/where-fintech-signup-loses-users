@@ -1,0 +1,15 @@
+tag,class,n_human,n_ai,precision,recall
+stage,S0,44,25,0.84,0.48
+stage,S1,22,24,0.67,0.73
+stage,S2a,7,3,0.67,0.29
+stage,S2b,8,12,0.42,0.62
+stage,S3,6,7,0.57,0.67
+stage,S4,8,20,0.3,0.75
+stage,S5,7,3,0.33,0.14
+stage,S6,50,70,0.59,0.82
+stage,S7,5,4,1.0,0.8
+stage,S8,23,12,0.67,0.35
+noe,new,24,23,0.35,0.33
+noe,existing,43,90,0.4,0.84
+noe,unclear,113,67,0.87,0.51
+funnel,True,58,69,0.65,0.78

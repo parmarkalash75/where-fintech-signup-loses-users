@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Founder memo: sign-up drop-off</title>
+<style>
+@page{size:A4;margin:16mm 17mm}
+body{font:10.5pt/1.45 "Helvetica Neue",Arial,sans-serif;color:#141414;margin:0}
+h1{font-size:18pt;line-height:1.15;margin:0 0 4pt;font-weight:600}
+h2{font-size:12pt;margin:12pt 0 4pt;font-weight:600}
+p{margin:0 0 6pt}ul,ol{margin:0 0 6pt;padding-left:16pt}li{margin-bottom:3pt}
+.meta{color:#5b5b57;font-size:9pt;margin-bottom:8pt}
+.ask{background:#ffe600;padding:6pt 8pt;margin:6pt 0 8pt}
+table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:4pt 0 6pt}
+th,td{text-align:left;padding:3pt 6pt 3pt 0;border-bottom:.5pt solid #bbb;vertical-align:top}
+th{border-bottom:1pt solid #141414;font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}
+.small{font-size:8.5pt;color:#5b5b57}
+</style></head><body>
+<h1>Founder memo: where Indian fintech sign-up loses people, and the first fix to test</h1>
+<div class="meta">Kalash Singh Parmar · 9 December 2026 · Portfolio case study on 6 apps (Kissht, KreditBee, Moneyview, PowerUp, Groww, OneCard) · Dashboard: outputs/dashboard/index.html</div>
+
+<div class="ask"><b>Recommendation.</b> Build the simpler sign-up first (type an email instead of forced Google sign-in, ask for permissions after the user sees the product, shorter first form). It is worth about ₹0.5–2.2 crore a year per 1 lakh monthly sign-up starts, takes about 3 person-weeks, and can be proven with a 4-week A/B test that guards against higher defaults.</div>
+
+<h2>1. The problem</h2>
+<p>Users install a lending or investing app and never finish sign-up. Apps don't publish where they drop off, so I used two public-safe sources: 2,473 Play Store complaints (from 15,097 reviews over 12 months) and my own sign-up walkthroughs on all six apps (46 screens, stopped before KYC or any credit check).</p>
+
+<h2>2. Three findings</h2>
+<ol>
+<li><b>About a third of complaints are about getting in: 37% (likely range 31–43%).</b> Without OneCard, which makes up 61% of complaints, it is 25% (19–32%). The range is wide because I measured how often the AI tagging disagreed with 260 reviews I labelled blind and carried that error into the estimate.</li>
+<li><b>Inside the funnel, the problems are technical failures (about 58%) and decisions without a reason (about 16%).</b> For example (paraphrased, not a real quote): an OTP that never arrives, or a rejection with no explanation. These shares are rough: they come from AI tags before correction.</li>
+<li><b>The heaviest flows ask the most before showing any value.</b> Forced Google sign-in at Kissht and Moneyview; two permission pop-ups before anything useful at 4 of 6 apps; PAN demanded straight after OTP at PowerUp and KreditBee. OneCard looked lightest but was the one sign-up I could not finish (email verification failed three times). Apps genuinely differ in where users get stuck (chi-square p &lt; 0.001, moderate strength, Cramér's V 0.16).</li>
+</ol>
+
+<h2>3. What fixing it is worth (lending apps, per 1 lakh sign-up starts a month)</h2>
+<table><tr><th>Fix</th><th class="n">₹ crore a year, P10–P90</th><th class="n">Median</th></tr>
+<tr><td>Simpler sign-up</td><td class="n">0.5–2.2</td><td class="n">1.1</td></tr>
+<tr><td>Rejection with a reason and a next step</td><td class="n">0.4–1.8</td><td class="n">0.9</td></tr>
+<tr><td>KYC help (explain PAN, save and return)</td><td class="n">0.4–1.7</td><td class="n">0.9</td></tr></table>
+<p>Value = extra loans × contribution per loan (interest kept + fees − expected loss − running costs), drawn 20,000 times from low/base/high inputs (Monte Carlo). Contribution per loan ₹1,300–3,600, anchored on Kissht's public filings. Marketing cost and repeat loans are excluded, so this is conservative. A 10,000-starts-a-month startup divides by 10. <b>The single biggest unknown is the lift</b> (how much sign-up actually improves), which no one publishes; that is what the test is for.</p>
+
+<h2>4. Why the simpler sign-up first</h2>
+<p>On rupees alone the three fixes overlap. RICE (Reach × Impact × Confidence ÷ Effort, with impact in rupees) breaks the tie: 18.9 for simpler sign-up vs 8.6 for KYC help and 3.4 for rejection reasons. It ranks first in 94% of simulated runs, and stays first unless it takes more than about 7 person-weeks. Confidence (50/40/30%) and effort (3/4/8 person-weeks) are my estimates. Note: rejection reasons may be required by RBI rules anyway (confirmed for banks; not verified for NBFC lenders), so they may happen regardless.</p>
+
+<h2>5. How to prove it (designed, not run)</h2>
+<ul>
+<li><b>Hypothesis and metric:</b> the new flow raises sign-up completion within 7 days. New installs split 50/50 at random.</li>
+<li><b>Size and length:</b> 20,943 users per group detect a 2% lift (65% to 66.3%) with 80% power at 5% significance: 2 weeks of traffic at 1 lakh starts a month. Run 4 weeks so the default check has about 2,800 loans per group; read defaults about 6 weeks later.</li>
+<li><b>Guardrails:</b> first-EMI bounce must not rise more than 2 points; also fraud, notification opt-in, crashes and tickets. Check the 50/50 split (sample ratio check) and fix the end date in advance.</li>
+<li><b>At seed stage (10,000 starts a month):</b> target a 5% lift (3,301 per group, about 3 weeks). Defaults can't be measured inside the test, so watch approval rate and keep 10% of users on the old flow for 3 months.</li>
+</ul>
+<p>The fix only loses money if the extra borrowers are about 14 points more likely to default (0.7 points on the group average), which no test of this size can detect. So the guardrail catches disasters; the holdout catches slow leaks.</p>
+
+<h2>6. Limits</h2>
+<ul>
+<li>Reviews come from unhappy users who chose to post: they show where pain is, not drop-off rates.</li>
+<li>AI tags agree moderately with mine (kappa 0.51, range 0.43–0.60); one human labeller, no user interviews.</li>
+<li>Baseline sign-up rate, traffic, lift and effort are assumptions; no app publishes them.</li>
+<li>I dropped an earlier claim that eligibility is the biggest wall for new users: reviews rarely say whether the writer was new.</li>
+</ul>
+<h2>7. Next steps for a startup</h2>
+<p>Pull the real step-by-step funnel from product analytics to replace the review-based shares, run the 4-week test, and in parallel write plain-language rejection reasons (cheap, and possibly a compliance item).</p>
+<p class="small">No review text or screenshots are reproduced; examples are paraphrased. Code, data tags and assumptions: project repository (docs/assumptions.md, outputs/experiment_design.md, outputs/prd.md).</p>
+</body></html>

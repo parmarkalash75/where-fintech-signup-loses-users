@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fintech sign-up drop-off</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, presented: a portfolio case study a founder skims in three minutes
+   IDEA a lab poster of a sign-up funnel: blue title band, white panels, one magenta result
+   PICTURE big horizontal bars with range whiskers; an A/B split diagram; fix cards drawn to size
+   COLOUR oxford blue #0b1f4b, white, ice #eef2fb panels, magenta #e0115f for the answer; fixed light palette
+   TYPE Red Hat Display 800 for numbers and titles + Red Hat Text
+   LAYOUT blue hero with title and four number cards, chart directly beneath; chapters as alternating bands */
+:root{color-scheme:light;--blue:#0b1f4b;--blue2:#2a4a9c;--ice:#eef2fb;--line:#d6deef;--ink:#0b1f4b;--soft:#4d5b7c;--mag:#e0115f;--grey:#c3ccdf;--bg:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.ice{background:var(--ice)}
+.dark{background:var(--blue);color:#fff}
+h1,h2,h3,.big{font-family:"Red Hat Display",system-ui,sans-serif}
+h1{font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1.04;letter-spacing:-.025em;margin:0 0 16px;max-width:20ch;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;max-width:24ch;text-wrap:balance}
+h3{font-weight:700;font-size:19px;margin:0 0 8px;line-height:1.25}
+p{margin:0 0 12px;max-width:62ch}
+.lede{font-size:19px;opacity:.85;max-width:56ch}
+.small{font-size:14px;color:var(--soft)}
+.dark .small{color:#b8c6ea}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--mag);margin-bottom:10px}
+.dark .tag{color:#ff7aa8}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);display:flex;gap:4px 22px;flex-wrap:wrap;padding:12px max(5vw,16px);font-size:15px;border-bottom:1px solid #22396f}
+nav a{color:#fff;text-decoration:none;opacity:.85;padding:4px 0}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:30px}
+.kpi{background:#fff;color:var(--ink);border-radius:14px;padding:20px 22px}
+.kpi .big{font-weight:800;font-size:clamp(34px,4vw,48px);line-height:1;letter-spacing:-.03em;white-space:nowrap;display:block;margin-bottom:10px}
+.kpi.hot{background:var(--mag);color:#fff}
+.kpi span{font-size:15px;line-height:1.4;display:block}
+.panel{background:#fff;border-radius:16px;padding:clamp(18px,2.6vw,30px);border:1px solid var(--line)}
+.ice .panel{border:0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:end;margin-bottom:18px}
+.bars{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) 7.5em;gap:10px 16px;align-items:center}
+.bar{display:contents}
+.bl{font-weight:500;line-height:1.2}
+.bl small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.tr{position:relative;height:30px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/25% 100%}
+.fill{position:absolute;left:0;top:4px;height:22px;border-radius:0 6px 6px 0;background:var(--blue2)}
+.fill.g{background:var(--grey)}
+.fill.m{background:var(--mag)}
+.wh{position:absolute;top:14px;height:2px;background:var(--ink)}
+.wh::before,.wh::after{content:"";position:absolute;top:-6px;width:2px;height:14px;background:var(--ink)}
+.wh::before{left:0}.wh::after{right:0}
+.bv{font-family:"Red Hat Display";font-weight:700;font-size:18px;white-space:nowrap;text-align:right;line-height:1.1}
+.bv small{display:block;font-family:"Red Hat Text";font-weight:400;font-size:13px;color:var(--soft)}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px;margin-top:24px}
+.stackbar{display:flex;height:54px;border-radius:10px;overflow:hidden;margin:14px 0 12px}
+.stackbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden}
+.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 18px;font-size:15px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.quote{font-style:italic;background:var(--ice);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:15px}
+.quote small{display:block;font-style:normal;color:var(--soft);margin-top:4px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin-top:24px}
+.app{background:var(--ice);border-radius:14px;padding:16px 18px}
+.app .big{font-weight:800;font-size:38px;line-height:1;display:block;margin:6px 0 10px}
+.meter{height:8px;background:#fff;border-radius:4px;overflow:hidden;margin-bottom:10px}
+.meter b{display:block;height:100%;background:var(--blue2)}
+.app.top .meter b{background:var(--mag)}
+.app p{font-size:14px;color:var(--soft);margin:0}
+.seen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:16px}
+.seen div{border-top:2px solid var(--ink);padding-top:12px;font-size:15px}
+.seen b{display:block;font-family:"Red Hat Display";font-size:17px;margin-bottom:2px}
+.fixes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:24px}
+.fix{border-radius:16px;padding:22px;background:#fff}
+.fix.win{background:var(--blue);color:#fff}
+.fix .big{font-weight:800;font-size:clamp(36px,4vw,46px);line-height:1;letter-spacing:-.02em;display:block;margin:12px 0 4px}
+.fix .sub{font-size:14px;opacity:.8}
+.rg{position:relative;height:14px;background:rgba(11,31,75,.1);border-radius:7px;margin:16px 0 6px}
+.fix.win .rg{background:rgba(255,255,255,.18)}
+.rg b{position:absolute;top:0;height:14px;border-radius:7px;background:var(--blue2)}
+.fix.win .rg b{background:var(--mag)}
+.rg i{position:absolute;top:-4px;width:4px;height:22px;margin-left:-2px;background:currentColor;border-radius:2px}
+.rgax{display:flex;justify-content:space-between;font-size:12px;opacity:.7}
+.score{display:flex;justify-content:space-between;align-items:end;gap:10px;border-top:1px solid rgba(127,140,170,.35);margin-top:16px;padding-top:12px;font-size:15px}
+.score b{font-family:"Red Hat Display";font-size:30px;font-weight:800;line-height:1}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:center;margin-top:24px}
+.node{background:#fff;color:var(--ink);border-radius:14px;padding:16px;text-align:center}
+.node .big{font-weight:800;font-size:26px;display:block;line-height:1.15}
+.node.b{background:var(--mag);color:#fff}
+.arrow{font-size:28px;color:#8fa8e0;text-align:center}
+.split{display:grid;gap:10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.facts div{border-top:2px solid #8fa8e0;padding-top:10px;font-size:15px}
+.facts b{display:block;font-family:"Red Hat Display";font-size:28px;font-weight:800;line-height:1.15}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.steps span{background:var(--ice);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500}
+.lim{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 28px}
+.lim p{border-left:3px solid var(--mag);padding-left:12px;font-size:15px;margin:0}
+details{margin-top:22px;font-size:15px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 28px}
+.terms p{margin:6px 0;font-size:15px}
+footer{font-size:14px}
+@media(max-width:640px){.bars{grid-template-columns:minmax(0,1fr) max-content!important}.bar{display:grid;grid-column:1 / -1;grid-template-columns:minmax(0,1fr) max-content;gap:4px 10px;margin-bottom:6px}.bar .tr{grid-column:1 / -1;order:3}.axrow .bl,.axrow .bv{display:none}.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}
+@media(prefers-reduced-motion:no-preference){.fill{animation:grow .9s ease-out both}@keyframes grow{from{width:0}}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><a href="#where">Where it breaks</a><a href="#apps">Apps</a><a href="#rupees">Rupees</a><a href="#test">A/B test</a><a href="#limits">Limits</a></nav>
+
+<header class="band dark"><div class="in">
+<span class="tag">Product case study · 6 Indian fintech apps · Dec 2026</span>
+<h1>1 in 3 app complaints are about just getting in</h1>
+<p class="lede">I analysed 2,473 Play Store complaints and signed up on six lending, investing and credit card apps myself, to find where users drop off and which fix is worth building first.</p>
+<div class="kpis">
+<div class="kpi hot"><span class="big">37%</span><span>of complaints are about sign-up. Likely range 31–43%.</span></div>
+<div class="kpi"><span class="big">₹1.1 Cr</span><span>a year from the top fix, per 1 lakh sign-ups a month. Range ₹0.5–2.2 Cr.</span></div>
+<div class="kpi"><span class="big">#1 in 94%</span><span>of 20,000 simulated rankings: the simpler sign-up.</span></div>
+<div class="kpi"><span class="big">2 weeks</span><span>of traffic to prove it with an A/B test. Designed, not run.</span></div>
+</div>
+</div></header>
+
+<section class="band ice" id="where"><div class="in">
+<span class="tag">The problem</span>
+<h2>Every app loses people at the door, some far more than others</h2>
+<div class="panel" style="margin-top:18px">
+<div class="head"><h3 style="margin:0">Share of each app's complaints about sign-up</h3><div class="key"><span><i style="background:var(--blue2)"></i>best estimate</span><span><i style="background:var(--ink);height:2px;vertical-align:4px"></i>likely range</span></div></div>
+<div class="bars" id="apps1"></div>
+<div class="bars axrow" style="margin-top:4px"><div class="bar"><span class="bl"></span><div class="ax"><span>0%</span><span>15%</span><span>30%</span><span>45%</span><span>60%</span></div><span class="bv"></span></div></div>
+<p class="small" style="margin-top:14px">OneCard alone is 61% of all complaints, so without it the share is 25% (19–32%). Ranges include a correction for AI tagging errors, checked against 260 reviews I labelled by hand.</p>
+</div>
+<div class="two">
+<div class="panel">
+<h3>What goes wrong during sign-up</h3>
+<p class="small">1,134 sign-up complaints, by type of problem (rough, before error correction)</p>
+<div class="stackbar" id="sb"></div>
+<div class="leg" id="leg"></div>
+<div class="quote">"Says an OTP was sent but nothing arrives."<small>Made-up paraphrase of a common pattern, not a real review.</small></div>
+<div class="quote">"Rejected right after I filled everything in, no reason given."<small>Made-up paraphrase, not a real review.</small></div>
+</div>
+<div class="panel">
+<h3>Where in the journey complaints land</h3>
+<p class="small">Blue = sign-up steps (they add up to 37%)</p>
+<div class="bars" id="stages" style="grid-template-columns:minmax(8em,12em) minmax(0,1fr) 3em"></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="apps"><div class="in">
+<span class="tag">I signed up myself</span>
+<h2>The heaviest sign-ups ask for the most before showing anything</h2>
+<p>46 screens across six apps, stopped before KYC documents or any credit check. The friction score adds points for every field, document, OTP, wait and permission pop-up.</p>
+<div class="apps" id="fric"></div>
+<div class="seen">
+<div><b>Forced Google sign-in</b>Kissht and Moneyview give no option to type an email.</div>
+<div><b>Pop-ups before value</b>4 of 6 apps ask for two permissions before showing anything.</div>
+<div><b>PAN right after OTP</b>PowerUp and KreditBee ask for it with no skip.</div>
+<div><b>Lightest, yet blocked</b>OneCard scored lowest but I couldn't finish: the email check failed 3 times.</div>
+</div>
+</div></section>
+
+<section class="band ice" id="rupees"><div class="in">
+<span class="tag">The fix</span>
+<h2>Three fixes are worth about the same. The cheapest one wins.</h2>
+<p>Yearly value for a lending app with 1 lakh sign-up starts a month, from 20,000 simulations. The RICE score weighs that value by confidence and effort.</p>
+<div class="fixes" id="fixes"></div>
+<p class="small" style="margin-top:14px">Value per loan ₹1,300–3,600, based on Kissht's public filings. The biggest unknown is how much sign-up actually improves, which is exactly what the A/B test measures. Confidence and effort are my estimates.</p>
+</div></section>
+
+<section class="band dark" id="test"><div class="in">
+<span class="tag">How to prove it</span>
+<h2>A four-week A/B test, with a check that defaults don't rise</h2>
+<p class="small">Designed, not run.</p>
+<div class="flow">
+<div class="node"><span class="big">New installs</span>split at random</div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="split"><div class="node"><span class="big">A · 50%</span>current sign-up</div><div class="node b"><span class="big">B · 50%</span>simpler sign-up</div></div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="node"><span class="big">Compare</span>% who finish sign-up in 7 days</div>
+</div>
+<div class="facts">
+<div><b>20,943</b>users per group to spot a 2% lift (65% → 66.3%)</div>
+<div><b>4 weeks</b>so there are ~2,800 loans per group to check defaults</div>
+<div><b>≤ 2 points</b>allowed rise in missed first EMIs (the guardrail)</div>
+<div><b>3 weeks</b>for a seed startup with 10,000 starts a month, aiming for a 5% lift</div>
+</div>
+</div></section>
+
+<section class="band" id="limits"><div class="in">
+<span class="tag">Honest limits</span>
+<h2>What I can't verify</h2>
+<div class="lim" style="margin-top:16px">
+<p>Reviews come from unhappy users who chose to post. They show where the pain is, not drop-off rates.</p>
+<p>The AI's tags agree moderately with mine (kappa 0.51), so every share is a range.</p>
+<p>Sign-up rates, traffic and the fix's lift are assumptions: apps don't publish them.</p>
+<p>One human labeller and no user interviews. I dropped one claim that didn't survive checking.</p>
+</div>
+<details><summary>Method and terms</summary>
+<div class="steps"><span>15,097 reviews scraped</span><span>2,473 complaints</span><span>NMF topic model</span><span>AI tagging + 260 human labels</span><span>Error-corrected ranges</span><span>Chi-square test</span><span>₹ driver tree + Monte Carlo</span><span>RICE</span><span>A/B test design</span></div>
+<div class="terms">
+<p><b>Likely range (95% interval):</b> where the true value probably sits, right 19 times in 20.</p>
+<p><b>Kappa:</b> agreement between two labellers after removing lucky matches (0 = luck, 1 = perfect).</p>
+<p><b>Monte Carlo:</b> rerun the sum thousands of times with random inputs and read off the spread.</p>
+<p><b>RICE:</b> Reach × Impact × Confidence ÷ Effort, used to rank ideas.</p>
+<p><b>Lift:</b> how much the new version raises the number, e.g. 65% → 66.3% is a 2% lift.</p>
+<p><b>Guardrail:</b> a number that must not get worse, even if the main one improves.</p>
+</div>
+</details>
+</div></section>
+
+<footer class="band dark" style="padding-block:28px"><div class="in">Kalash Singh Parmar · Data: public Google Play reviews (Dec 2025 to Dec 2026) and my own sign-up walkthroughs.</div></footer>
+
+<script>
+{
+const pc=v=>Math.round(v*100)+'%';
+const bar=(l,s,lo,mid,hi,max,cls,val,sub)=>`<div class="bar"><div class="bl">${l}${s?`<small>${s}</small>`:''}</div><div class="tr"><div class="fill ${cls}" style="width:${mid/max*100}%"></div>${hi!=null?`<div class="wh" style="left:${lo/max*100}%;width:${(hi-lo)/max*100}%"></div>`:''}</div><div class="bv">${val}${sub?`<small>${sub}</small>`:''}</div></div>`;
+const A=[['OneCard','credit card',.38,.451,.524],['KreditBee','lending',.229,.347,.459],['Moneyview','lending',.211,.296,.387],['PowerUp','investing',.191,.257,.335],['Kissht','lending',.157,.247,.36],['Groww','investing',.089,.157,.243],['All six apps','2,473 complaints',.314,.373,.434,'m']];
+document.getElementById('apps1').innerHTML=A.map(a=>bar(a[5]?'<b>'+a[0]+'</b>':a[0],a[1],a[2],a[3],a[4],.6,a[5]||'',pc(a[3]),`${pc(a[2])}–${pc(a[4])}`)).join('');
+const I=[['Technical failure',660,'#2a4a9c'],['Rejected, no reason',187,'#e0115f'],['Slow or long',85,'#5f7bc4'],['Bad update',77,'#8fa8e0'],['Other',125,'#c3ccdf']];
+document.getElementById('sb').innerHTML=I.map(i=>`<div style="width:${i[1]/1134*100}%;background:${i[2]}">${i[1]/1134>.1?pc(i[1]/1134):''}</div>`).join('');
+document.getElementById('leg').innerHTML=I.map(i=>`<span><i style="background:${i[2]}"></i>${i[0]} · ${pc(i[1]/1134)}</span>`).join('');
+const S=[['App won’t open',.152,1],['Login',.053,1],['Eligibility',.047,1],['Loan set-up',.046,1],['Phone / email check',.044,1],['KYC documents',.029,1],['Using the product',.259,0],['No detail given',.207,0],['Support',.131,0],['Closing account',.027,0]];
+document.getElementById('stages').innerHTML=S.map(s=>bar(s[0],'',0,s[1],null,.3,s[2]?'':'g',pc(s[1]))).join('');
+const F=[['Moneyview',34.3,10,126],['Kissht',25,7,118],['KreditBee',23.3,10,76],['Groww',20.3,7,46],['PowerUp',19.3,6,52],['OneCard',14.4,4,154]];
+document.getElementById('fric').innerHTML=F.map((f,i)=>`<div class="app${i?'':' top'}"><h3 style="margin:0">${f[0]}</h3><span class="big">${f[1].toFixed(0)}</span><div class="meter"><b style="width:${f[1]/35*100}%"></b></div><p>friction score · ${f[2]} screens · ${f[3]} s</p></div>`).join('');
+const X=[['Simpler sign-up','Type an email, permissions later, shorter form',.539,1.133,2.176,'18.9','Build first',1],['KYC help','Explain PAN, allow save and return',.381,.861,1.704,'8.6','Second',0],['Rejection with a reason','Say why, and what to do next',.375,.91,1.792,'3.4','Third',0]];
+document.getElementById('fixes').innerHTML=X.map(x=>`<div class="fix${x[7]?' win':''}"><h3 style="margin:0">${x[0]}</h3><div class="sub">${x[1]}</div><span class="big">₹${x[3].toFixed(1)} Cr</span><div class="sub">a year, likely ₹${x[2].toFixed(1)}–${x[4].toFixed(1)} Cr</div><div class="rg"><b style="left:${x[2]/2.5*100}%;width:${(x[4]-x[2])/2.5*100}%"></b><i style="left:${x[3]/2.5*100}%"></i></div><div class="rgax"><span>₹0</span><span>₹2.5 Cr</span></div><div class="score"><span>RICE score<br><small>${x[6]}</small></span><b>${x[5]}</b></div></div>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+labeller,dimension_vs_human_60,agreement,kappa
+A,funnel_yes_no,0.75,0.4
+A,has_detail_(not_S0),0.833,0.468
+A,stage_10_codes,0.517,0.399
+B,funnel_yes_no,0.75,0.4
+B,has_detail_(not_S0),0.8,0.392
+B,stage_10_codes,0.517,0.398
+C,funnel_yes_no,0.767,0.429
+C,has_detail_(not_S0),0.833,0.468
+C,stage_10_codes,0.567,0.458
+vote,funnel_yes_no,0.767,0.429
+vote,has_detail_(not_S0),0.833,0.468
+vote,stage_10_codes,0.533,0.42

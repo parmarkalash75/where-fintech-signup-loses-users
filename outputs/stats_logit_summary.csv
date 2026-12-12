@@ -1,0 +1,9 @@
+metric,value
+n,2467
+one_star_share,0.86
+mcfadden_r2,0.038
+lr_test_issue_types_chi2,25.5
+lr_test_df,8
+lr_test_p,1.28e-03
+reference_issue,I1
+reference_app,onecard

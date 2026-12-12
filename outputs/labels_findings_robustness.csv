@@ -1,0 +1,8 @@
+finding,A,B,C,vote,ci95_low,ci95_high,survives,keyword_check
+S2a (new-user phone/OTP/email sign-up) share of 300 is under 5%,0.017,0.023,0.023,0.023,0.007,0.04,True,keywords: 29 of 300 mention OTP/login/verify words
+Sign-up verification complaints are mostly existing users (S2b > S2a),3.0,-1.0,-3.0,-1.0,-8.0,6.0,False,keywords can't tell new from existing
+Eligibility (S4) is the largest sign-up-funnel stage,30.0,31.0,24.0,27.0,11.0,44.0,True,keywords: eligibility words 39 vs verify 29 vs KYC 18
+"About a third of complaints are in the sign-up funnel (S1-S5), 25-45%",0.333,0.33,0.337,0.337,0.283,0.393,True,
+New users who get stuck: eligibility (S4) beats KYC (S3),6.0,10.0,11.0,7.0,-2.0,16.0,False,
+S4 complaints are mostly existing (repeat) borrowers,0.52,0.462,0.432,0.469,0.326,0.617,False,
+OneCard is most of 'app won't open' (S1),0.65,0.571,0.65,0.591,0.389,0.8,False,

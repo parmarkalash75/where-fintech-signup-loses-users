@@ -1,0 +1,10 @@
+comparison,tag,n,kappa,raw_agreement
+D vs vote,stage,298,0.867,0.899
+D vs vote,funnel yes/no,298,0.909,0.96
+D vs vote,issue_1,292,0.834,0.863
+D vs vote,new_or_existing,298,0.777,0.866
+D vs labeller A,stage,298,0.867,0.899
+D vs labeller B,stage,298,0.862,0.896
+D vs labeller C,stage,298,0.839,0.879
+D vs me blind 60,stage,59,0.41,0.525
+vote vs me blind 60,stage,59,0.433,0.542

@@ -1,0 +1,14 @@
+first_emi_bounce_base,allowed_rise_pts,loans_per_group,signup_starts_per_group,traffic,months_of_traffic_both_groups,plus_wait_for_first_emi_months
+8%,2.0,2276,32649,1 lakh starts a month,0.7,1.5
+8%,2.0,2276,32649,"10,000 starts a month (seed startup)",6.5,1.5
+8%,3.0,1012,14517,1 lakh starts a month,0.3,1.5
+8%,3.0,1012,14517,"10,000 starts a month (seed startup)",2.9,1.5
+10%,2.0,2783,39922,1 lakh starts a month,0.8,1.5
+10%,2.0,2783,39922,"10,000 starts a month (seed startup)",8.0,1.5
+10%,3.0,1237,17745,1 lakh starts a month,0.4,1.5
+10%,3.0,1237,17745,"10,000 starts a month (seed startup)",3.5,1.5
+15%,2.0,3942,56547,1 lakh starts a month,1.1,1.5
+15%,2.0,3942,56547,"10,000 starts a month (seed startup)",11.3,1.5
+15%,3.0,1752,25132,1 lakh starts a month,0.5,1.5
+15%,3.0,1752,25132,"10,000 starts a month (seed startup)",5.0,1.5
+"BREAK-EVEN (the sizing step base, +5% lift)",all new loans: +0.66 PD pts; only the extra loans: +13.9 PD pts,,,,gain Rs 1.06 Cr a year,

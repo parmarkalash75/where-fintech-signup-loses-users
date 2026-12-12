@@ -1,0 +1,47 @@
+app,step_no,screen_name,stage,friction_v1
+kissht,1,Notification permission pop-up on launch,permissions,2.0
+kissht,2,Enter mobile number,phone_otp,1.0
+kissht,3,Verify OTP (auto-filled),phone_otp,3.5
+kissht,4,App tracking (ATT) pop-up,permissions,2.0
+kissht,5,Personal details form,basic_details,6.0
+kissht,6,Email via Google sign-in (forced),basic_details,3.5
+kissht,7,Home dashboard with loan offer,offer_eligibility,0.0
+powerup,1,App tracking (ATT) pop-up on launch,permissions,2.0
+powerup,2,Notification permission pop-up,permissions,2.0
+powerup,3,Welcome screen (Get Started),intro,0.0
+powerup,4,Enter mobile number,phone_otp,1.0
+powerup,5,Verify OTP,phone_otp,3.3
+powerup,6,PAN screen framed as 'Fetch mutual fund portfolio',pan,5.0
+powerup,7,On re-open: forced device lock (Face ID or passcode),permissions,2.0
+kreditbee,1,App tracking (ATT) pop-up on launch,permissions,2.0
+kreditbee,2,Notification permission pop-up,permissions,2.0
+kreditbee,3,Select language (English/Hindi),other,1.0
+kreditbee,4,Welcome screen listing all loan products,intro,0.0
+kreditbee,5,Enter mobile number + consent tick box,phone_otp,2.0
+kreditbee,6,Verify OTP,phone_otp,3.3
+kreditbee,7,Referral code pop-up,other,0.0
+kreditbee,8,Home dashboard with progress tracker,offer_eligibility,0.0
+kreditbee,9,Lender consent (long legal text),other,0.0
+kreditbee,10,Enter PAN (10 boxes),pan,3.0
+moneyview,1,App tracking (ATT) pop-up on launch,permissions,2.0
+moneyview,2,Welcome screen (Get started),intro,0.0
+moneyview,3,Notification pop-up over sign-up form,permissions,2.0
+moneyview,4,Email via Google sign-in (forced),basic_details,3.5
+moneyview,5,Mobile number + consent tick box,phone_otp,2.0
+moneyview,6,Full Terms & Conditions page,other,0.0
+moneyview,7,Verify OTP,phone_otp,3.3
+moneyview,8,Tell us about yourself + 4 consent boxes,income_employment,9.0
+moneyview,9,Please wait (eligibility check),offer_eligibility,2.5
+moneyview,10,Not eligible screen,offer_eligibility,0.0
+onecard,1,Launch / intro (screenshot blocked),intro,0.0
+onecard,2,Enter mobile number,phone_otp,1.0
+onecard,3,Verify OTP (4-digit),phone_otp,3.4
+onecard,4,Email verification (Gmail x2 + Sign in with Apple),basic_details,6.0
+groww,1,Google account chooser,basic_details,1.0
+groww,2,Notification permission pop-up,permissions,2.0
+groww,3,Login (Continue with Google / another email),intro,0.0
+groww,4,Enter mobile number,phone_otp,1.0
+groww,5,Verify OTP,phone_otp,3.3
+groww,6,Set up 4-digit Groww PIN,basic_details,2.0
+groww,7,Confirm PAN details (auto-fetched),pan,4.0
+groww,8,Exit survey 'Why are you skipping?',other,1.0

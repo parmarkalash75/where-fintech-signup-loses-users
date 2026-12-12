@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <!-- wireframe for Fix 1 (simpler sign-up). Generic boxes only: no real app screens, logos or text. -->
+  <rect width="1000" height="760" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold" fill="#111">Fix 1, simpler sign-up: before (A) and after (B). Wireframe, generic loan app</text>
+  <text x="20" y="50" fill="#555">Grey boxes = screens. Dark boxes = system pop-ups. Red = the friction seen in the walkthrough step walkthroughs. Green = the change.</text>
+
+  <!-- Row A -->
+  <text x="20" y="85" font-size="15" font-weight="bold" fill="#b42318">A. Today (control)</text>
+  <g transform="translate(20,95)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">1. App opens</text>
+    <rect x="15" y="60" width="180" height="70" rx="6" fill="#333"/>
+    <text x="25" y="85" fill="#fff">Allow notifications?</text>
+    <text x="25" y="108" fill="#ccc">Don't allow   |   Allow</text>
+    <rect x="15" y="145" width="180" height="70" rx="6" fill="#333"/>
+    <text x="25" y="170" fill="#fff">Allow tracking?</text>
+    <text x="25" y="193" fill="#ccc">Ask not to   |   Allow</text>
+    <text x="14" y="245" fill="#b42318">2 pop-ups before the user</text>
+    <text x="14" y="262" fill="#b42318">has seen any product</text>
+    <text x="14" y="279" fill="#b42318">(4 of 6 apps)</text>
+  </g>
+  <g transform="translate(260,95)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">2. Email</text>
+    <rect x="15" y="60" width="180" height="40" rx="6" fill="#fff" stroke="#b42318" stroke-width="2"/>
+    <text x="28" y="85">Continue with Google</text>
+    <text x="14" y="130" fill="#555">(no way to type an email)</text>
+    <text x="14" y="245" fill="#b42318">Forced Google account</text>
+    <text x="14" y="262" fill="#b42318">(2 of 3 lending apps);</text>
+    <text x="14" y="279" fill="#b42318">one sign-up abandoned here</text>
+  </g>
+  <g transform="translate(500,95)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">3. First form</text>
+    <g fill="#fff" stroke="#aaa">
+      <rect x="15" y="45" width="180" height="16"/><rect x="15" y="66" width="180" height="16"/>
+      <rect x="15" y="87" width="180" height="16"/><rect x="15" y="108" width="180" height="16"/>
+      <rect x="15" y="129" width="180" height="16"/>
+    </g>
+    <g fill="#fff" stroke="#aaa">
+      <rect x="15" y="155" width="12" height="12"/><rect x="15" y="175" width="12" height="12"/>
+      <rect x="15" y="195" width="12" height="12"/><rect x="15" y="215" width="12" height="12"/>
+    </g>
+    <text x="35" y="166" fill="#555">consent</text><text x="35" y="186" fill="#555">consent</text>
+    <text x="35" y="206" fill="#555">consent</text><text x="35" y="226" fill="#555">consent</text>
+    <text x="14" y="262" fill="#b42318">6 to 9 fields incl. 4 tick</text>
+    <text x="14" y="279" fill="#b42318">boxes (Kissht, Moneyview)</text>
+  </g>
+  <g transform="translate(740,95)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">4. KYC / offer</text>
+    <text x="14" y="80" fill="#555">Users who got here</text>
+    <text x="14" y="97" fill="#555">continue as today</text>
+    <text x="14" y="262" fill="#555">(unchanged in this test)</text>
+  </g>
+
+  <!-- Row B -->
+  <text x="20" y="420" font-size="15" font-weight="bold" fill="#067647">B. New flow (treatment)</text>
+  <g transform="translate(20,430)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">1. App opens</text>
+    <rect x="15" y="50" width="180" height="90" rx="6" fill="#fff" stroke="#067647" stroke-width="2"/>
+    <text x="25" y="75">See what loan you</text>
+    <text x="25" y="92">could get in 2 minutes</text>
+    <rect x="25" y="105" width="160" height="26" rx="13" fill="#067647"/>
+    <text x="72" y="123" fill="#fff">Get started</text>
+    <text x="14" y="262" fill="#067647">No pop-ups yet:</text>
+    <text x="14" y="279" fill="#067647">value first (R3)</text>
+  </g>
+  <g transform="translate(260,430)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">2. Email</text>
+    <rect x="15" y="45" width="180" height="34" rx="6" fill="#fff" stroke="#067647" stroke-width="2"/>
+    <text x="25" y="67" fill="#777">Type your email</text>
+    <text x="90" y="100" fill="#555">or</text>
+    <rect x="15" y="110" width="180" height="34" rx="6" fill="#fff" stroke="#999"/>
+    <text x="28" y="132">Continue with Google</text>
+    <text x="14" y="170" fill="#555">Then: 6-digit code sent to</text>
+    <text x="14" y="187" fill="#555">the email; resend after 30s;</text>
+    <text x="14" y="204" fill="#555">"change email" link</text>
+    <text x="14" y="262" fill="#067647">Typed or Google,</text>
+    <text x="14" y="279" fill="#067647">both shown (R1, R2)</text>
+  </g>
+  <g transform="translate(500,430)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">3. First form</text>
+    <g fill="#fff" stroke="#aaa">
+      <rect x="15" y="45" width="180" height="20"/><rect x="15" y="72" width="180" height="20"/>
+      <rect x="15" y="99" width="180" height="20"/><rect x="15" y="126" width="180" height="20"/>
+    </g>
+    <text x="20" y="59" fill="#777">Name</text><text x="20" y="86" fill="#777">Date of birth</text>
+    <text x="20" y="113" fill="#777">Pincode</text><text x="20" y="140" fill="#777">Income range</text>
+    <rect x="15" y="160" width="12" height="12" fill="#fff" stroke="#aaa"/>
+    <text x="35" y="171" fill="#555">consents legal requires</text>
+    <text x="14" y="245" fill="#067647">5 or fewer fields; rest</text>
+    <text x="14" y="262" fill="#067647">asked later (R4); progress</text>
+    <text x="14" y="279" fill="#067647">saved if user leaves (R5)</text>
+  </g>
+  <g transform="translate(740,430)">
+    <rect width="210" height="290" rx="18" fill="#f2f2f2" stroke="#999"/>
+    <text x="14" y="28" font-weight="bold">4. Indicative offer</text>
+    <rect x="15" y="45" width="180" height="50" rx="6" fill="#fff" stroke="#999"/>
+    <text x="25" y="67">You could get up to</text>
+    <text x="25" y="85" fill="#777">[amount] at [rate]</text>
+    <rect x="15" y="110" width="180" height="80" rx="6" fill="#333"/>
+    <text x="25" y="132" fill="#fff">Get notified when your</text>
+    <text x="25" y="149" fill="#fff">money is sent?</text>
+    <text x="25" y="175" fill="#ccc">Not now   |   Allow</text>
+    <text x="14" y="245" fill="#067647">Permission asked at the</text>
+    <text x="14" y="262" fill="#067647">moment of value, with a</text>
+    <text x="14" y="279" fill="#067647">reason (R3)</text>
+  </g>
+  <text x="20" y="748" fill="#555">Measured in the A/B test: share of starters who pass each numbered step, and who finish sign-up within 7 days (primary metric). R1 to R5 = requirements in outputs/prd.md.</text>
+</svg>

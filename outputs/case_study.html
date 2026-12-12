@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Case study: where Indian fintech sign-up loses people</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--blue:#0b1f4b;--blue2:#2a4a9c;--ice:#eef2fb;--line:#d6deef;--soft:#4d5b7c;--mag:#e0115f}
+html,body{margin:0;padding:0}
+body{width:210mm;height:297mm;overflow:hidden;font:8.9pt/1.36 "Red Hat Text",Arial,sans-serif;color:var(--blue);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,.num{font-family:"Red Hat Display",Arial,sans-serif}
+header{background:var(--blue);color:#fff;padding:8mm 14mm 5mm}
+.kicker{font-size:7.8pt;letter-spacing:.12em;text-transform:uppercase;color:#aebbe0;margin-bottom:3pt}
+h1{font-size:16.5pt;line-height:1.12;margin:0 0 5pt;font-weight:800}
+h1 em{font-style:normal;color:#ff4f8f}
+.by{font-size:8.6pt;color:#cdd6ee}
+.by a{color:#fff}
+main{padding:4.5mm 14mm 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-bottom:3.5mm}
+.stat{background:var(--ice);border-radius:6px;padding:5pt 9pt}
+.stat .num{font-size:15pt;font-weight:800;line-height:1.05}
+.stat .num.m{color:var(--mag)}
+.stat div:last-child{font-size:8.2pt;color:var(--soft);margin-top:2pt}
+h2{font-size:10.5pt;margin:0 0 3pt;font-weight:700}
+h2 .n{display:inline-block;width:14pt;height:14pt;border-radius:50%;background:var(--mag);color:#fff;font-size:8pt;text-align:center;line-height:14pt;margin-right:5pt;vertical-align:1pt}
+p{margin:0 0 4pt}
+.q{font-size:9.3pt;margin-bottom:3mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+ol.f{margin:0;padding:0;list-style:none;counter-reset:f}
+ol.f li{position:relative;padding-left:15pt;margin-bottom:3pt;counter-increment:f}
+ol.f li:before{content:counter(f);position:absolute;left:0;top:1pt;width:11pt;height:11pt;border-radius:50%;background:var(--blue);color:#fff;font-size:7pt;font-weight:700;text-align:center;line-height:11pt}
+.chart{border:1px solid var(--line);border-radius:6px;padding:6pt 10pt 2pt;margin:2.5mm 0 3mm}
+.chart .t{font-weight:700;font-size:9.6pt;margin-bottom:1pt}
+.chart .s{font-size:7.8pt;color:var(--soft);margin-bottom:5pt}
+.box{border-top:2px solid var(--blue);padding-top:5pt}
+ul{margin:0;padding-left:11pt}li{margin-bottom:2pt}
+.small{font-size:7.6pt;color:var(--soft)}
+.skills{background:var(--ice);border-radius:6px;padding:6pt 9pt;margin-top:3mm;font-size:7.9pt}
+.skills b{color:var(--blue)}
+.skills span.h{font-weight:700;color:var(--mag);text-transform:uppercase;font-size:7pt;letter-spacing:.08em;margin-right:3pt}
+footer{position:absolute;bottom:7mm;left:14mm;right:14mm;font-size:7.3pt;color:var(--soft);border-top:1px solid var(--line);padding-top:4pt}
+</style></head><body>
+<header>
+<div class="kicker">Product case study · 6 Indian fintech apps · Dec 2026</div>
+<h1>Where Indian fintech sign-up loses people, <em>and the first fix to test</em></h1>
+<div class="by">Kalash Singh Parmar · Kissht, KreditBee, Moneyview, PowerUp Money, Groww, OneCard · Interactive dashboard: <a href="dashboard/index.html">outputs/dashboard/index.html</a></div>
+</header>
+<main>
+<p class="q"><b>The question.</b> People install a lending or investing app and never finish signing up. Apps don't publish where they drop off. Where does the pain sit, which fix is worth building first, and how would you prove it works?</p>
+
+<div class="stats">
+<div class="stat"><div class="num m">37%</div><div>of 2,473 complaints are about getting in (likely range 31–43%)</div></div>
+<div class="stat"><div class="num">₹0.5–2.2 Cr</div><div>a year from a simpler sign-up, per 1 lakh monthly sign-up starts (P10–P90)</div></div>
+<div class="stat"><div class="num">20,943</div><div>users per group to detect a 2% lift in an A/B test I designed (not run)</div></div>
+</div>
+
+<div class="cols">
+<div>
+<h2><span class="n">1</span>Method, in three lines</h2>
+<p>Pulled 15,097 Play Store reviews (12 months, 6 apps) and found 2,473 complaints. Discovered themes with an <b>NMF topic model</b>, turned them into a codebook (funnel stage × issue type) and tagged every complaint with <b>LLM labelling</b>.</p>
+<p>Checked the tags against 260 reviews I labelled blind (<b>Cohen's kappa</b> 0.51, moderate) and carried that error into every share as a range. Walked through all 6 sign-ups myself (46 screens, stopped before KYC).</p>
+</div>
+<div>
+<h2><span class="n">2</span>Three findings</h2>
+<ol class="f">
+<li><b>About a third of complaints are about getting in:</b> 37% (31–43%); 25% without OneCard, which is 61% of all complaints.</li>
+<li><b>The wall is technical, not paperwork.</b> "App won't open" (15%) dwarfs KYC (3%). Inside the funnel, about 58% of issues are failures like an OTP that never arrives (paraphrased).</li>
+<li><b>Heavy flows ask before they show value:</b> forced Google sign-in at 2 apps, 2 permission pop-ups at 4 of 6, PAN right after OTP at 2. Apps differ in where users get stuck (chi-square p &lt; 0.001).</li>
+</ol>
+</div>
+</div>
+
+<div class="chart">
+<div class="t">Share of complaints by stage, corrected for tagging error</div>
+<div class="s">Dot = best estimate; bar = likely range (from 260 blind human labels). Shares of all 2,473 complaints; the rest have no stage detail. "Won't open" includes some existing users.</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 215" width="100%" role="img" aria-label="Share of complaints by stage with likely ranges"><style>.gh{font:700 9.5px 'Red Hat Text',Arial,sans-serif;fill:#0b1f4b;letter-spacing:.04em}.lb{font:11px 'Red Hat Text',Arial,sans-serif;fill:#0b1f4b}.vl{font:10.5px 'Red Hat Text',Arial,sans-serif;fill:#4d5b7c}.vb{font-weight:700;fill:#0b1f4b}.ax{font:9.5px 'Red Hat Text',Arial,sans-serif;fill:#4d5b7c}</style><line x1="175.0" x2="175.0" y1="22" y2="199" stroke="#d6deef" stroke-width="1"/><text x="175.0" y="209" class="ax" text-anchor="middle">0%</text><line x1="300.7" x2="300.7" y1="22" y2="199" stroke="#d6deef" stroke-width="1"/><text x="300.7" y="209" class="ax" text-anchor="middle">10%</text><line x1="426.4" x2="426.4" y1="22" y2="199" stroke="#d6deef" stroke-width="1"/><text x="426.4" y="209" class="ax" text-anchor="middle">20%</text><line x1="552.1" x2="552.1" y1="22" y2="199" stroke="#d6deef" stroke-width="1"/><text x="552.1" y="209" class="ax" text-anchor="middle">30%</text><text x="0" y="17" class="gh">GETTING IN: SIGN-UP FUNNEL · 37% OF COMPLAINTS (31–43%)</text><text x="0" y="34.5" class="lb">App won't install or open</text><line x1="314.5" x2="418.9" y1="30.5" y2="30.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="366.1" cy="30.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="34.5" class="vl" text-anchor="end"><tspan class="vb">15%</tspan> (11–19%)</text><text x="0" y="51.5" class="lb">Login (returning user)</text><line x1="208.9" x2="279.3" y1="47.5" y2="47.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="241.6" cy="47.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="51.5" class="vl" text-anchor="end"><tspan class="vb">5%</tspan> (3–8%)</text><text x="0" y="68.5" class="lb">Eligibility / rejection</text><line x1="202.7" x2="269.3" y1="64.5" y2="64.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="234.1" cy="64.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="68.5" class="vl" text-anchor="end"><tspan class="vb">5%</tspan> (2–8%)</text><text x="0" y="85.5" class="lb">Bank mandate / payout</text><line x1="202.7" x2="275.6" y1="81.5" y2="81.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="232.8" cy="81.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="85.5" class="vl" text-anchor="end"><tspan class="vb">5%</tspan> (2–8%)</text><text x="0" y="102.5" class="lb">Sign-up OTP / verification</text><line x1="201.4" x2="265.5" y1="98.5" y2="98.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="230.3" cy="98.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="102.5" class="vl" text-anchor="end"><tspan class="vb">4%</tspan> (2–7%)</text><text x="0" y="119.5" class="lb">KYC and documents</text><line x1="193.9" x2="237.9" y1="115.5" y2="115.5" stroke="#e0115f" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="211.5" cy="115.5" r="4.5" fill="#e0115f" stroke="#fff" stroke-width="1.5"/><text x="740" y="119.5" class="vl" text-anchor="end"><tspan class="vb">3%</tspan> (2–5%)</text><text x="0" y="143" class="gh">AFTER SIGN-UP</text><text x="0" y="160.5" class="lb">Using the product</text><line x1="435.2" x2="573.5" y1="156.5" y2="156.5" stroke="#8f9bb8" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="500.6" cy="156.5" r="4.5" fill="#8f9bb8" stroke="#fff" stroke-width="1.5"/><text x="740" y="160.5" class="vl" text-anchor="end"><tspan class="vb">26%</tspan> (21–32%)</text><text x="0" y="177.5" class="lb">Customer support</text><line x1="286.9" x2="402.5" y1="173.5" y2="173.5" stroke="#8f9bb8" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="339.7" cy="173.5" r="4.5" fill="#8f9bb8" stroke="#fff" stroke-width="1.5"/><text x="740" y="177.5" class="vl" text-anchor="end"><tspan class="vb">13%</tspan> (9–18%)</text><text x="0" y="194.5" class="lb">Closing the account</text><line x1="203.9" x2="226.5" y1="190.5" y2="190.5" stroke="#8f9bb8" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="208.9" cy="190.5" r="4.5" fill="#8f9bb8" stroke="#fff" stroke-width="1.5"/><text x="740" y="194.5" class="vl" text-anchor="end"><tspan class="vb">3%</tspan> (2–4%)</text></svg>
+</div>
+
+<div class="cols">
+<div class="box">
+<h2>What the fix is worth</h2>
+<p><b>₹0.5–2.2 crore a year</b> (median 1.1) for a simpler sign-up: type an email instead of forced Google sign-in, ask permissions later, shorter first form. Lending apps, per 1 lakh sign-up starts a month.</p>
+<ul class="small" style="font-size:7.9pt">
+<li>Value = extra loans × contribution per loan (₹1,300–3,600 after expected loss, anchored on Kissht's public filings).</li>
+<li>20,000-draw <b>Monte Carlo</b> over low/base/high inputs. The biggest unknown is the lift itself.</li>
+<li>Ranked first by <b>RICE</b> (18.9 vs 8.6 and 3.4) in 94% of simulated runs. Effort and confidence are my estimates.</li>
+</ul>
+</div>
+<div class="box">
+<h2>How to prove it: A/B test (designed, not run)</h2>
+<ul style="font-size:8.3pt">
+<li><b>Hypothesis:</b> the shorter flow raises sign-up completion within 7 days. New installs split 50/50.</li>
+<li><b>Primary metric:</b> sign-up completion. <b>Guardrails:</b> first-EMI bounce (max +2 pts), fraud, crashes.</li>
+<li><b>Sample size:</b> 20,943 per group for a 2% lift (65% → 66.3%) at 80% power, 5% significance.</li>
+<li><b>Duration:</b> 4 weeks at 1 lakh starts a month; check the 50/50 split (SRM) before reading results.</li>
+</ul>
+</div>
+</div>
+
+<div class="skills">
+<span class="h">Next steps</span> Replace review shares with the real funnel from product analytics, run the 4-week test, and write plain-language rejection reasons in parallel (cheap, possibly an RBI compliance item).<br>
+<span class="h">Skills</span> <b>NMF topic model</b>, <b>logistic regression</b>, <b>LLM labelling</b> · <b>Cohen's kappa</b>, <b>precision/recall/F1</b>, <b>Wilson &amp; bootstrap intervals</b>, <b>chi-square</b>, <b>z-test</b> · <b>Monte Carlo</b> · <b>A/B test design</b> (power, MDE, SRM) · <b>funnel</b>, <b>codebook</b>, <b>friction walkthroughs</b>, <b>₹ driver tree</b>, <b>RICE</b>, <b>PRD</b>
+</div>
+</main>
+<footer>Reviews show where unhappy users feel pain, not drop-off rates. One human labeller, no user interviews; baseline sign-up rate, lift and effort are assumptions. No review text or screenshots are reproduced; examples are paraphrased. Code, tags and assumptions in the project repository.</footer>
+</body></html>

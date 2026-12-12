@@ -1,0 +1,10 @@
+scenario,fix,baseline_loans_yr,contribution_per_loan_rs,extra_loans_yr,extra_rs_cr_yr
+all_low,F1 Simpler sign-up,32670,750,653,0.05
+all_low,F2 KYC help,32670,750,327,0.02
+all_low,F3 Rejection with reason,32670,750,926,0.07
+base,F1 Simpler sign-up,83655,2139,4183,0.89
+base,F2 KYC help,83655,2139,3346,0.72
+base,F3 Rejection with reason,83655,2139,4449,0.83
+all_high,F1 Simpler sign-up,226800,6021,22680,13.66
+all_high,F2 KYC help,226800,6021,18144,10.92
+all_high,F3 Rejection with reason,226800,6021,12636,5.02

@@ -1,0 +1,6 @@
+check,n,kappa_or_count,raw_agreement
+"stage, all",59,0.433,0.542
+"stage, both gave a detail stage (no S0)",43,0.462,0.605
+funnel yes/no,59,0.425,0.763
+new_or_existing,59,0.172,0.407
+disagreements that are S0 vs a stage,27,10.0,

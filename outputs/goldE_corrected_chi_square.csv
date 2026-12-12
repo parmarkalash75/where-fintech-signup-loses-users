@@ -1,0 +1,3 @@
+table,chi2_low,chi2_mid,chi2_high,V_low,V_mid,V_high,share_of_rounds_p_below_0.001
+all 6 apps,240.8,337.4,434.5,0.14,0.165,0.187,1.0
+excl OneCard,62.7,99.4,151.2,0.127,0.16,0.198,0.998

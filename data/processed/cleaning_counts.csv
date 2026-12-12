@@ -1,0 +1,12 @@
+step,reviews
+raw reviews,15097
+after removing duplicate review IDs,15097
+after removing empty reviews,15097
+of which English,14425
+of which Hinglish,422
+of which other script (set aside),82
+"of which no letters, e.g. emoji only (set aside)",168
+"copy-paste text duplicates within an app (kept for ratings, not NLP)",7271
+"under 4 words (kept for ratings, not NLP)",9342
+reviews with any personal data masked,25
+NLP-ready reviews,5605
