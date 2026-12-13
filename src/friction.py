@@ -1,4 +1,4 @@
-"""Friction index v1 for the walkthrough step sign-up walkthroughs.
+"""Friction index v1 for the sign-up walkthroughs.
 
 Per screen:  fields + W_DOC*documents + 2*(OTP or wait shown) + wait_seconds/10 + 2*(permission ask)
 Per app:     sum over screens up to and including the stop point, plus the number of screens.

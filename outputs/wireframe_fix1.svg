@@ -2,7 +2,7 @@
   <!-- wireframe for Fix 1 (simpler sign-up). Generic boxes only: no real app screens, logos or text. -->
   <rect width="1000" height="760" fill="#ffffff"/>
   <text x="20" y="30" font-size="18" font-weight="bold" fill="#111">Fix 1, simpler sign-up: before (A) and after (B). Wireframe, generic loan app</text>
-  <text x="20" y="50" fill="#555">Grey boxes = screens. Dark boxes = system pop-ups. Red = the friction seen in the walkthrough step walkthroughs. Green = the change.</text>
+  <text x="20" y="50" fill="#555">Grey boxes = screens. Dark boxes = system pop-ups. Red = the friction seen in the sign-up walkthroughs. Green = the change.</text>
 
   <!-- Row A -->
   <text x="20" y="85" font-size="15" font-weight="bold" fill="#b42318">A. Today (control)</text>

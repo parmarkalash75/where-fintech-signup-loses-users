@@ -7,7 +7,7 @@ A product case study (December 2026) by Kalash Singh Parmar on six Indian fintec
 **Start here:**
 - One-page case study: [outputs/case_study.pdf](outputs/case_study.pdf)
 - Two-page founder memo: [outputs/memo.pdf](outputs/memo.pdf)
-- One-page visual summary: [outputs/dashboard/index.html](outputs/dashboard/index.html) (open in a browser)
+- One-page visual summary: [open the dashboard](https://parmarkalash75.github.io/where-fintech-signup-loses-users/outputs/dashboard/) (source: [outputs/dashboard/index.html](outputs/dashboard/index.html))
 
 ## The answer in four lines
 1. **About a third of complaints are about getting in:** 37% of 2,473 complaints (likely range 31–43%), 25% without OneCard.
@@ -46,7 +46,7 @@ All rupee figures are ranges from stated assumptions ([docs/assumptions.md](docs
 |---|---|
 | A one-page read | [outputs/case_study.pdf](outputs/case_study.pdf) |
 | A founder or hiring manager | [outputs/memo.pdf](outputs/memo.pdf) (two pages) |
-| A visual summary | [outputs/dashboard/index.html](outputs/dashboard/index.html) |
+| A visual summary | [the dashboard](https://parmarkalash75.github.io/where-fintech-signup-loses-users/outputs/dashboard/) ([source](outputs/dashboard/index.html)) |
 | A product team | [outputs/prd.md](outputs/prd.md), [outputs/wireframe_fix1.svg](outputs/wireframe_fix1.svg) |
 | An analyst running the test | [outputs/experiment_design.md](outputs/experiment_design.md) |
 | Anyone checking the method | [docs/decision_log.md](docs/decision_log.md), [docs/gold_validation.md](docs/gold_validation.md), [docs/assumptions.md](docs/assumptions.md) |

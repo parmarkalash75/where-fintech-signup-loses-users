@@ -29,7 +29,7 @@ Precision = when D says X, how often the vote agrees. Recall = of the vote's X, 
 | **Funnel yes/no** | 101 | 0.96 | 0.92 | **0.94** |
 | New user | 40 | 0.74 | 0.85 | 0.79 |
 
-Compared with the classifier step word model (TF-IDF + logistic regression, cross-validated): KYC F1 0.00 → 0.88, mandate 0.17 → 0.80, OTP/login 0.44 → 0.67-0.77. The weakest spots are S2a (only 7 examples, so its F1 is shaky) and issue types I2 dead end (F1 0.57) and I4 consent (0.67).
+Compared with the word model (TF-IDF + logistic regression, cross-validated): KYC F1 0.00 → 0.88, mandate 0.17 → 0.80, OTP/login 0.44 → 0.67-0.77. The weakest spots are S2a (only 7 examples, so its F1 is shaky) and issue types I2 dead end (F1 0.57) and I4 consent (0.67).
 
 Caveat: the vote is also made by the LLM. High agreement shows the labelling is **repeatable**, not that it is **right**.
 

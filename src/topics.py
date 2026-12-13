@@ -8,7 +8,7 @@ Privacy: this script never prints or writes review text. Outputs are only
 keywords and counts:
   outputs/topics_k{K}_keywords.csv   top keywords per theme
   outputs/topics_by_app.csv          reviews per theme per app (chosen K)
-  outputs/seed_tag_counts.csv        keyword counts for the walkthrough step seed tags
+  outputs/seed_tag_counts.csv        keyword counts for the walkthrough seed tags
 
 Usage: python src/topics.py [path/to/reviews_clean.csv] [outputs_dir]
 """

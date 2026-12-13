@@ -39,7 +39,7 @@ Each term is used later; here is what it means, with a small example.
 
 | Item | Choice | Why |
 |---|---|---|
-| **Hypothesis** | Offering a typed email (with Google as a one-tap option), moving permission pop-ups to after the user sees their loan offer, and cutting the first form to 5 or fewer fields will raise sign-up completion among new users, without raising early defaults. | Each part targets a problem seen in the walkthrough step walkthroughs (PRD section 1). |
+| **Hypothesis** | Offering a typed email (with Google as a one-tap option), moving permission pop-ups to after the user sees their loan offer, and cutting the first form to 5 or fewer fields will raise sign-up completion among new users, without raising early defaults. | Each part targets a problem seen in the sign-up walkthroughs (PRD section 1). |
 | **Who is in the test** | New installs only, counted the first time they open the sign-up screen. Existing users never see either version. | People who install but never open sign-up can't be affected, so counting them would only add noise. |
 | **Unit** | The app install (device ID), assigned once and kept. | A user who leaves and comes back must see the same version, or the comparison blurs. |
 | **Split** | 50/50. Start at 5% of new users for 2 days to catch crashes (a **ramp**), then go to 50/50. Ramp-days are not counted in the results. | 50/50 gives the most power for a given number of people. |
@@ -88,9 +88,9 @@ The baseline matters too (`outputs/experiment_sample_size.csv` has all 18 cases)
 | | Large app (1 lakh starts a month) | Seed startup (10,000 starts a month) |
 |---|---|---|
 | MDE for the primary metric | **2%** relative (1.3 points) | **5%** relative (3.25 points) |
-| Why | Covers the whole the sizing step range (2 to 10%), and traffic is cheap | 2% would take about 4 months. If the true lift is only 2%, that's worth about ₹4 lakh a year at this size (the sizing step median, scaled), so missing it is an acceptable cost |
+| Why | Covers the whole sizing range (2 to 10%), and traffic is cheap | 2% would take about 4 months. If the true lift is only 2%, that's worth about ₹4 lakh a year at this size (the sizing step median, scaled), so missing it is an acceptable cost |
 | People joining the test | 4 weeks (about 92,000 people, 46,000 per group). 2 weeks is enough for the primary; the extra 2 weeks are for the default guardrail | 3 weeks (about 7,000 people) |
-| Primary read | the earlier step (4 weeks + 7-day window) | the earlier step |
+| Primary read | After 4 weeks + a 7-day window | After 3 weeks + a 7-day window |
 | Default guardrail read | About 6 weeks after that, when first EMIs are due | Not possible inside the test (Part 4) |
 
 With 46,000 per group, the large app can actually catch a lift of about 1.4% (65% to 65.9%) (power calculations run backwards: a bigger sample means a smaller MDE).

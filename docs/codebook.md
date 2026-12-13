@@ -1,6 +1,6 @@
 # Codebook v2: complaint tags (funnel stage x issue type)
 
-Built on the topic-model step (7 Dec 2026) from topic modelling (`src/topics.py`, TF-IDF + NMF, K=16) on the 2,473 NLP-ready reviews rated 1-3 stars, plus the walkthrough step walkthrough seed tags. The labelling step tested it (v1.1 rules); the validation step made v2 (section at the end).
+Built on the topic model (7 Dec 2026) from topic modelling (`src/topics.py`, TF-IDF + NMF, K=16) on the 2,473 NLP-ready reviews rated 1-3 stars, plus the walkthrough seed tags. The labelling step tested it (v1.1 rules); the validation step made v2 (section at the end).
 
 **Base for every number here:** NLP-ready 1-3 star reviews (n = 2,473), of which OneCard is 1,505 (61%). These are *not* shares of all users or all reviews.
 
@@ -31,7 +31,7 @@ Give each review **one stage** (where in the journey it went wrong) and **one or
 **S1-S5 are the sign-up and KYC funnel this project is about. S6-S8 happen after sign-up.** They stay in the codebook so we can say what share of complaints are about sign-up at all.
 
 ## Dimension 2: issue type
-| Code | Issue type | Meaning | the walkthrough step seed tag it covers |
+| Code | Issue type | Meaning | walkthrough seed tag it covers |
 |---|---|---|---|
 | I1 | Technical failure | Something breaks: OTP never comes, crash, error screen, endless loading | OTP/login errors |
 | I2 | Dead end | User is stuck with no way forward or back (e.g. email screen with no skip, no edit option) | Email dead ends |

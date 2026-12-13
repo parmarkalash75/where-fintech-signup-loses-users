@@ -1,6 +1,6 @@
 """Final tags for all 2,473 complaint reviews, from the LLM reading each review.
 
-Why: the classifier step word model (src/classify.py) could not learn the rare sign-up
+Why: the word model (src/classify.py) could not learn the rare sign-up
 stages (KYC F1 0.00, mandate 0.17, OTP/login 0.44). So a fresh LLM session
 read and tagged all 2,473 complaint reviews blind, using codebook v1.1, in
 shuffled order (labeller "D", data/labels_ai/labeller_D_all.csv). The 300

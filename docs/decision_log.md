@@ -63,7 +63,7 @@ My call, to save time. Final labels are the LLM's for all 300; `source` column r
 I declined a second blind check. Label quality will be shown instead by an LLM test-retest on 50 reviews (the validation step), the existing 60 human blind labels, and wider rupee ranges on the sizing step.
 
 **7 Dec 2026 | triangulate labels with three AI labellers (I chose the full fix).**
-No more hand-labelling, so two fresh LLM sessions labelled all 300 blind; final = 2-of-3 vote. Findings reported only if they hold for every labeller, the vote and a bootstrap 95% interval. Two earlier the labelling step claims did not survive and were withdrawn (OTP/login mostly returning users; S4 mostly repeat borrowers).
+No more hand-labelling, so two fresh LLM sessions labelled all 300 blind; final = 2-of-3 vote. Findings reported only if they hold for every labeller, the vote and a bootstrap 95% interval. Two earlier claims from the labelling round did not survive and were withdrawn (OTP/login mostly returning users; S4 mostly repeat borrowers).
 
 **7 Dec 2026 | classifier = TF-IDF + logistic regression, no LLM-labelling of all 2,473.**
 Cheap (no extra LLM cost), transparent and fast. 5-fold CV: funnel yes/no 80% (baseline 66%), stage 62% (baseline 41%), issue 60% (baseline 28%). S2a and S2b merged into S2 (13 examples). Model counts are used for funnel share and S1/S4/S6 only; S2, S3 and S5 (F1 0.44, 0.00, 0.17) are reported from the 300 labels instead. Labelled rows keep their vote label.

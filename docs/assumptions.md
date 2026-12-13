@@ -69,9 +69,9 @@ Monte Carlo, 20,000 draws, each input drawn from a triangle between its low, bas
 | **F2 KYC help** | ₹0.4 Cr | ₹0.9 Cr | ₹1.7 Cr |
 | **F3 Rejection with a reason** | ₹0.4 Cr | ₹0.9 Cr | ₹1.8 Cr |
 
-- F1 is worth more than F3 in 68% of draws and more than F2 in 72%. The three are close: **no fix is a clear winner on rupees alone**, so the RICE step's RICE (effort and confidence) decides.
+- F1 is worth more than F3 in 68% of draws and more than F2 in 72%. The three are close: **no fix is a clear winner on rupees alone**, so the RICE scoring (effort and confidence) decides.
 - All-low and all-high corners (every input at its worst or best at once) give ₹0.05 Cr to ₹14 Cr for F1. These are extremes, not likely outcomes, which is why the Monte Carlo is used.
-- **Biggest driver** (F1 tornado, `outputs/sizing_tornado_F1.csv`): the lift itself (₹0.4 to 1.8 Cr), then tenure, approval rate and ticket size. The lift is the one number nobody can look up, and it is exactly what the A/B-design step A/B test would measure.
+- **Biggest driver** (F1 tornado, `outputs/sizing_tornado_F1.csv`): the lift itself (₹0.4 to 1.8 Cr), then tenure, approval rate and ticket size. The lift is the one number nobody can look up, and it is exactly what the A/B test would measure.
 - Scale: a seed-stage lender with 10,000 starts a month gets one tenth: about ₹5 lakh to ₹22 lakh a year for F1.
 
 ## What is not counted
