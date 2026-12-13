@@ -1,0 +1,8 @@
+scenario,F1 first,F2 first,F3 first
+"full RICE (rupees, confidence, effort all uncertain)",0.938,0.06,0.002
+same confidence for all three,0.866,0.12,0.014
+same effort for all three,0.804,0.136,0.06
+rupees only (the sizing step),0.551,0.192,0.258
+"F1 effort at its worst (5 pw), F3 at its best (5 pw)",0.695,0.266,0.039
+"F1 confidence 30%, F2 and F3 50%",0.538,0.401,0.062
+break-even: F1 stays first up to 7 person-weeks (base guess 3),,,

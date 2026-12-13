@@ -1,0 +1,9 @@
+data/raw/
+walkthroughs/screens/
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+data/processed/reviews_clean.csv
+data/labelling/
+data/processed/*.xlsx

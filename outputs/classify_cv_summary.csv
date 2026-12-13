@@ -1,0 +1,4 @@
+target,n_labelled,n_classes,model_accuracy,model_macro_f1,baseline_majority_accuracy,baseline_majority_label,baseline_app_only_accuracy,baseline_app_only_macro_f1
+funnel,298,2,0.802,0.774,0.661,post_signup,0.671,0.624
+stage,298,9,0.621,0.445,0.406,S6,0.44,0.128
+issue,294,9,0.595,0.411,0.276,none,0.344,0.158

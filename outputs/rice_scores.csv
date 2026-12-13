@@ -1,0 +1,4 @@
+fix,reach_users_a_month,impact_rs_per_user_reached,rs_cr_a_year_median,confidence,effort_person_weeks,rice_score_lakh_per_pw,rank
+F1 Simpler sign-up,100000,9.4,1.13,0.5,3,18.9,1
+F2 KYC help,66330,10.8,0.86,0.4,4,8.6,2
+F3 Rejection with reason,32786,23.1,0.91,0.3,8,3.4,3

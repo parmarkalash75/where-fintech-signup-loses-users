@@ -1,0 +1,67 @@
+table,app,group,adj_residual
+all 6 apps,groww,S0 no detail,2.7
+all 6 apps,kissht,S0 no detail,5.6
+all 6 apps,kreditbee,S0 no detail,6.0
+all 6 apps,moneyview,S0 no detail,2.4
+all 6 apps,onecard,S0 no detail,-10.2
+all 6 apps,powerup,S0 no detail,3.2
+all 6 apps,groww,S1 app won't open,-8.0
+all 6 apps,kissht,S1 app won't open,-4.2
+all 6 apps,kreditbee,S1 app won't open,-5.7
+all 6 apps,moneyview,S1 app won't open,-5.1
+all 6 apps,onecard,S1 app won't open,16.0
+all 6 apps,powerup,S1 app won't open,-5.6
+all 6 apps,groww,S2 OTP/login,-5.1
+all 6 apps,kissht,S2 OTP/login,-2.9
+all 6 apps,kreditbee,S2 OTP/login,-3.5
+all 6 apps,moneyview,S2 OTP/login,-4.7
+all 6 apps,onecard,S2 OTP/login,9.5
+all 6 apps,powerup,S2 OTP/login,-1.0
+all 6 apps,groww,S3-S5 KYC/eligibility/disbursal,-6.6
+all 6 apps,kissht,S3-S5 KYC/eligibility/disbursal,2.3
+all 6 apps,kreditbee,S3-S5 KYC/eligibility/disbursal,10.4
+all 6 apps,moneyview,S3-S5 KYC/eligibility/disbursal,6.1
+all 6 apps,onecard,S3-S5 KYC/eligibility/disbursal,-2.9
+all 6 apps,powerup,S3-S5 KYC/eligibility/disbursal,-4.3
+all 6 apps,groww,S6 using the product,12.6
+all 6 apps,kissht,S6 using the product,1.0
+all 6 apps,kreditbee,S6 using the product,-3.5
+all 6 apps,moneyview,S6 using the product,1.1
+all 6 apps,onecard,S6 using the product,-11.8
+all 6 apps,powerup,S6 using the product,7.5
+all 6 apps,groww,S7-S8 exit/support,1.1
+all 6 apps,kissht,S7-S8 exit/support,-1.8
+all 6 apps,kreditbee,S7-S8 exit/support,-2.7
+all 6 apps,moneyview,S7-S8 exit/support,-0.6
+all 6 apps,onecard,S7-S8 exit/support,2.4
+all 6 apps,powerup,S7-S8 exit/support,-1.2
+excl onecard,groww,S0 no detail,-1.6
+excl onecard,kissht,S0 no detail,2.5
+excl onecard,kreditbee,S0 no detail,2.1
+excl onecard,moneyview,S0 no detail,-1.2
+excl onecard,powerup,S0 no detail,-0.8
+excl onecard,groww,S1 app won't open,-2.3
+excl onecard,kissht,S1 app won't open,-0.9
+excl onecard,kreditbee,S1 app won't open,-0.7
+excl onecard,moneyview,S1 app won't open,1.9
+excl onecard,powerup,S1 app won't open,1.9
+excl onecard,groww,S2 OTP/login,-1.8
+excl onecard,kissht,S2 OTP/login,-1.1
+excl onecard,kreditbee,S2 OTP/login,-0.5
+excl onecard,moneyview,S2 OTP/login,-2.3
+excl onecard,powerup,S2 OTP/login,5.4
+excl onecard,groww,S3-S5 KYC/eligibility/disbursal,-8.3
+excl onecard,kissht,S3-S5 KYC/eligibility/disbursal,1.6
+excl onecard,kreditbee,S3-S5 KYC/eligibility/disbursal,9.5
+excl onecard,moneyview,S3-S5 KYC/eligibility/disbursal,5.2
+excl onecard,powerup,S3-S5 KYC/eligibility/disbursal,-5.6
+excl onecard,groww,S6 using the product,7.8
+excl onecard,kissht,S6 using the product,-1.8
+excl onecard,kreditbee,S6 using the product,-7.6
+excl onecard,moneyview,S6 using the product,-3.3
+excl onecard,powerup,S6 using the product,2.9
+excl onecard,groww,S7-S8 exit/support,2.7
+excl onecard,kissht,S7-S8 exit/support,-1.4
+excl onecard,kreditbee,S7-S8 exit/support,-2.2
+excl onecard,moneyview,S7-S8 exit/support,0.4
+excl onecard,powerup,S7-S8 exit/support,-0.3

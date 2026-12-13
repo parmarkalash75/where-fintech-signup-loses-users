@@ -1,0 +1,12 @@
+metric,P10,P50,P90
+baseline loans/yr,69292.012,91712.777,121124.484
+contribution per loan (Rs),1323.797,2306.39,3590.95
+share of draws with loss-making loans,0.0,,
+F1 Simpler sign-up: extra loans/yr,3020.269,5036.217,7946.94
+F1 Simpler sign-up: Rs crore/yr,0.539,1.133,2.176
+F2 KYC help: extra loans/yr,2107.722,3864.018,6250.75
+F2 KYC help: Rs crore/yr,0.381,0.861,1.704
+F3 Rejection with reason: extra loans/yr,2845.895,4788.125,7266.15
+F3 Rejection with reason: Rs crore/yr,0.375,0.91,1.792
+P(F1 beats F3),0.68,,
+P(F1 beats F2),0.721,,

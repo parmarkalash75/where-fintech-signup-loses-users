@@ -1,0 +1,31 @@
+set,tag,n,kappa,ci_low,ci_high,raw_agreement
+unbiased (blind60 + random120),stage (10 classes),180,0.513,0.426,0.596,0.6
+unbiased (blind60 + random120),"stage group (6, as in the statistics step)",180,0.543,0.46,0.628,0.633
+unbiased (blind60 + random120),funnel yes/no,180,0.552,0.425,0.67,0.794
+unbiased (blind60 + random120),new_or_existing,180,0.312,0.213,0.421,0.567
+unbiased (blind60 + random120),new user in funnel yes/no,180,0.168,-0.024,0.367,0.861
+unbiased (blind60 + random120),issue,179,0.529,0.44,0.615,0.598
+blind60 only,stage (10 classes),60,0.397,0.253,0.539,0.517
+blind60 only,"stage group (6, as in the statistics step)",60,0.42,0.27,0.566,0.55
+blind60 only,funnel yes/no,60,0.32,0.057,0.589,0.717
+blind60 only,new_or_existing,60,0.236,0.079,0.398,0.467
+blind60 only,new user in funnel yes/no,60,0.11,-0.154,0.425,0.783
+blind60 only,issue,59,0.464,0.318,0.616,0.542
+random120 only,stage (10 classes),120,0.567,0.461,0.659,0.642
+random120 only,"stage group (6, as in the statistics step)",120,0.599,0.488,0.696,0.675
+random120 only,funnel yes/no,120,0.648,0.505,0.776,0.833
+random120 only,new_or_existing,120,0.344,0.209,0.473,0.617
+random120 only,new user in funnel yes/no,120,0.204,-0.053,0.484,0.9
+random120 only,issue,120,0.555,0.458,0.655,0.625
+targeted80,stage (10 classes),80,0.557,0.435,0.669,0.638
+targeted80,"stage group (6, as in the statistics step)",80,0.594,0.469,0.713,0.675
+targeted80,funnel yes/no,80,0.509,0.342,0.679,0.75
+targeted80,new_or_existing,80,0.238,0.064,0.396,0.638
+targeted80,new user in funnel yes/no,80,0.149,-0.079,0.512,0.9
+targeted80,issue,80,0.662,0.535,0.781,0.738
+all 260,stage (10 classes),260,0.536,0.467,0.601,0.612
+all 260,"stage group (6, as in the statistics step)",260,0.568,0.496,0.636,0.646
+all 260,funnel yes/no,260,0.555,0.458,0.652,0.781
+all 260,new_or_existing,260,0.309,0.231,0.398,0.588
+all 260,new user in funnel yes/no,260,0.165,-0.01,0.344,0.873
+all 260,issue,259,0.571,0.504,0.638,0.641

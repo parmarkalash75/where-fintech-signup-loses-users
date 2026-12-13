@@ -1,0 +1,3 @@
+reading,funnel_share,boot_low,boot_high,note
+AI tags (final),0.459,,,"P(human funnel | AI funnel)=0.53, P(human funnel | AI not)=0.12, n=59"
+re-read like my blind 60,0.309,0.193,0.429,"P(human funnel | AI funnel)=0.53, P(human funnel | AI not)=0.12, n=59"

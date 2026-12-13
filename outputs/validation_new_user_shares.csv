@@ -1,0 +1,11 @@
+group,stage,count,n_new,share,wilson_low,wilson_high,D_precision_new_at_stage,boot_low_label_error,boot_high_label_error
+all apps,S2a,35,348,0.101,0.073,0.137,0.8,0.055,0.169
+all apps,S3,58,348,0.167,0.131,0.209,0.78,0.111,0.248
+all apps,S4,155,348,0.445,0.394,0.498,0.67,0.294,0.509
+all apps,S5,68,348,0.195,0.157,0.24,0.67,0.103,0.267
+all apps,other,32,348,0.092,0.066,0.127,,0.082,0.169
+excl OneCard,S2a,15,125,0.12,0.074,0.189,0.8,0.051,0.2
+excl OneCard,S3,34,125,0.272,0.202,0.356,0.78,0.169,0.368
+excl OneCard,S4,32,125,0.256,0.188,0.339,0.67,0.156,0.333
+excl OneCard,S5,23,125,0.184,0.126,0.261,0.67,0.098,0.255
+excl OneCard,other,21,125,0.168,0.113,0.243,,0.127,0.287
