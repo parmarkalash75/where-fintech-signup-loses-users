@@ -1,4 +1,4 @@
-"""Score the AI tags against my 260 human labels, and redo the validation step/7 numbers with label error.
+"""Score the AI tags against my 260 human labels, and redo the validation and statistics numbers with label error.
 
 Usage (from the repo root):  python3 src/gold_eval.py
 

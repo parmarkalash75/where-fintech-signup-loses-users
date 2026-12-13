@@ -68,7 +68,7 @@ Plain English: correcting for the AI's own mistakes barely moves anything, but t
 ### Human-reading scenario for the funnel share
 If every review were re-read the way I read the blind 60 (I called 53% of AI funnel tags funnel, and 12% of AI non-funnel tags funnel), the funnel share would be **31% (bootstrap 19-43%, n=59)** instead of 46%. (`validation_funnel_human_scenario.csv`)
 
-**Reported range for the funnel share: roughly 30-50% of complaints (AI reading 42-49%, human-reading scenario 19-43%).** the sizing step rupee sizing should use this whole range.
+**Reported range for the funnel share: roughly 30-50% of complaints (AI reading 42-49%, human-reading scenario 19-43%).** The rupee sizing should use this whole range.
 
 ## 4. Where new users get stuck (the headline)
 348 complaints come from new users (14%). Two intervals: Wilson = sampling only; label-error = also removes D's likely false positives (precision of "new user at stage X", from the 298 check rows). (`validation_new_user_shares.csv`)
@@ -92,7 +92,7 @@ See `docs/codebook.md` (v2 section). Gaps from the labelling step got codes: I9 
 **Not re-tagged.** All gap reviews in the 300 sit in S6, S0 or S8 (outside the funnel), so funnel numbers can't change, except PowerUp portfolio fetch. A keyword count found 23 PowerUp complaints mentioning fetch/import/sync, 21 tagged S6, of which 12 are new or unclear users. Moving those 12 into the funnel would raise PowerUp's funnel share from 20% to about 25%. Small; noted, not re-tagged, to save usage.
 
 ## What this means for the rest of the project
-- **the statistics step stats:** use corrected shares and their bootstrap intervals; run chi-square on app x stage with the raw tags and say the labels carry extra error.
-- **the sizing step rupee sizing:** funnel share 30-50%; new-user stage shares from the "with label error" column; the eligibility fix and KYC fix should both be sized.
-- **Interview line:** "LLM-labelled 2,473 reviews; agreement with a 3-labeller consensus kappa 0.87 (F1 ≥ 0.67 per stage); a 60-review human audit gave kappa 0.43, so I corrected shares for label error and report ranges."
+- **Statistics:** use corrected shares and their bootstrap intervals; run chi-square on app x stage with the raw tags and say the labels carry extra error.
+- **Rupee sizing:** funnel share 30-50%; new-user stage shares from the "with label error" column; the eligibility fix and KYC fix should both be sized.
+- **Interview line:** "LLM-labelled 2,473 reviews; agreement with a 3-labeller consensus kappa 0.87 (F1 ≥ 0.67 per stage); a 60-review human audit gave kappa 0.43, so I corrected shares for label error and report ranges." (Superseded: the 260-label audit gives kappa 0.51; see `docs/gold_validation.md`.)
 - **One cheap improvement if I want it later:** re-label 30 new-user reviews blind using codebook v2's new-vs-existing examples (about 15 minutes). That would test the weakest tag directly.

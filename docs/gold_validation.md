@@ -4,7 +4,7 @@ Run: `python3 src/gold_eval.py` (about 50 s on the Mac). Every number comes from
 Sheet built by `src/make_label_sheet.py`. Human labels saved as tags in `data/labels_human_260.csv`.
 
 ## What was labelled
-- **260 reviews labelled blind by me:** the labelling step blind 60, plus 200 new ones (none of them already labelled on the labelling step).
+- **260 reviews labelled blind by me:** the blind 60 from the first labelling round, plus 200 new ones (none of them labelled in that round).
 - Of the 200, **120 were random** (spread across apps in proportion) and **80 were targeted** where the AI looked unsure (20 each: new/existing "unclear" on a sign-up stage; "existing" on app-won't-open or login; AI "no detail" where the word model saw a stage; AI and word model disagree on sign-up yes/no).
 - **The headline scores use the "unbiased" 180** (blind 60 + random 120), because the targeted 80 were picked for being hard.
 - OneCard is 142 of the 260, so the overall scores mostly reflect OneCard.
@@ -23,7 +23,7 @@ Kappa: 0 = no better than chance, 1 = perfect. Below 0.4 is weak, 0.4-0.6 modera
 
 *High raw agreement only because almost everything is "no".
 - Random 120 alone: stage 0.57, funnel 0.65. Blind 60 alone: stage 0.40, funnel 0.32. The 60 were labelled before codebook v2 tightened the rules, which may explain the gap; this can't be verified.
-- On the validation step, 60 reviews gave stage kappa 0.43; re-scored here the blind 60 give 0.40 (CI 0.25-0.54). With 180 reviews the range is about half as wide: 0.43-0.60.
+- In the first validation check, 60 reviews gave stage kappa 0.43; re-scored here the blind 60 give 0.40 (CI 0.25-0.54). With 180 reviews the range is about half as wide: 0.43-0.60.
 
 ## 2. Where the AI goes wrong (all 260; `gold_error_patterns.csv`, `gold_by_class.csv`)
 1. **It calls people "existing" too readily.** The AI said "existing" 117 times; I agreed 43 times and said "unclear" 60 times. The AI seems to infer "existing" from words like "can't log in" or "app won't open" when the review doesn't say the person used the app before.
@@ -36,7 +36,7 @@ Kappa: 0 = no better than chance, 1 = perfect. Below 0.4 is weak, 0.4-0.6 modera
 ## 3. The numbers after correcting for label error (`gold_corrected_*.csv`)
 **Method (multiple imputation).** From the unbiased 180 we know, for each AI label, how often I gave each label (e.g. when the AI says S6, I also says S6 about 6 times in 10). In each of 1,000 rounds we resample those 180 reviews, rebuild that table, and give every one of the 2,473 reviews a "human-like" label drawn from it. Then we redo every share and test. The spread across rounds covers both sampling error and label error. Assumption: my reading is the reference, and the error pattern is the same across apps.
 
-| Measure | AI tags (the validation step/7) | Corrected, mid (95% range) |
+| Measure | AI tags (before correction) | Corrected, mid (95% range) |
 |---|---|---|
 | Complaints about the sign-up funnel (S1-S5) | 46% | **37% (31-43%)** |
 | Same, excluding OneCard | 26% | **25% (19-32%)** |
@@ -59,7 +59,7 @@ The full-tagging step/6 claim was that 45% of new-user sign-up complaints are ab
 - the AI's "new user" tag barely beats chance against me (kappa 0.17); and
 - I marked only 24 of the unbiased 180 as clearly "new". Most reviews simply don't say whether the person was still signing up (codebook rule 5: "loan rejected" with nothing else is "unclear"). That rule also pushes eligibility complaints out of the "new" bucket, so the corrected S4 share is probably an under-count.
 
-**Honest reading:** reviews can't reliably tell us which stage new users get stuck at. They can tell us roughly how big the sign-up funnel is among complaints (a quarter to two-fifths) and which stages dominate it per app. For the sizing step, the walkthrough log (the walkthrough step) is the main friction evidence per step, and review shares are used only as ranges.
+**Honest reading:** reviews can't reliably tell us which stage new users get stuck at. They can tell us roughly how big the sign-up funnel is among complaints (a quarter to two-fifths) and which stages dominate it per app. For the rupee sizing, the walkthrough log (`walkthroughs/log.csv`) is the main friction evidence per step, and review shares are used only as ranges.
 
 ## 5. Re-tagging
 Not done. The rule fixes below need someone to re-read the text, so re-tagging means another full AI pass over 2,173 reviews. The corrected estimates above already adjust for the AI's error pattern. The rules are recorded as codebook v3 for any future labelling.

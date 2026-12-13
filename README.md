@@ -90,3 +90,6 @@ Full detail: [docs/gold_validation.md](docs/gold_validation.md).
 
 ## Privacy
 Raw review text and my walkthrough screenshots are never committed or published. The repository holds only tags, counts, code and paraphrased examples. Tag files keep each review's Play Store ID so results can be traced, but no text, names or user details. Walkthroughs stopped before KYC or any credit check.
+
+## Licence
+Code and the author's own text and charts: MIT (see `LICENSE`). Play Store review text is not included.

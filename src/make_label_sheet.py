@@ -9,7 +9,7 @@ Picks 200 of the 2,473 complaint reviews that nobody has hand-labelled yet:
          or "existing" on an app-won't-open/login complaint (20)
       40 stage: AI said "no detail" (S0) but the word model saw a stage (20),
          or the two models disagree on sign-up yes/no, lowest confidence first (20)
-All 300 reviews already labelled on the labelling step (which include my blind 60) are excluded.
+All 300 reviews already labelled in the first labelling round (which include my blind 60) are excluded.
 The 200 are shuffled together, so I can't tell random from targeted.
 
 Outputs

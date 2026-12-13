@@ -130,7 +130,7 @@ GUARDRAILS (must not get worse beyond a set limit):
 Default rate is the most important guardrail: a fix that lets more people in can let more risky people in.
 
 ### 6. How we'll know it worked
-An **A/B test**: half of new installs get the new sign-up, half the old one, chosen at random, and we compare sign-up completion. Full design (sample size, how long, checks) is the A/B-design step. **Designed, not run.** The A/B test is also how we learn the real lift, the biggest unknown in the sizing step.
+An **A/B test**: half of new installs get the new sign-up, half the old one, chosen at random, and we compare sign-up completion. Full design (sample size, how long, checks) is in `outputs/experiment_design.md`. **Designed, not run.** The A/B test is also how we learn the real lift, the biggest unknown in the rupee sizing.
 
 ### 7. Risks and how to handle them
 | Risk | Why it matters | Mitigation |
